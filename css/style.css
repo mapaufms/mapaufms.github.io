@@ -598,3 +598,20 @@ footer.site-footer .foot-bottom{
   font-family: var(--font-mono);
   font-size: 0.72rem;
 }
+
+/* Foto de fundo do topo (página inicial) */
+.hero-photo{
+  background:
+    linear-gradient(90deg, rgba(28,16,8,0.80) 0%, rgba(28,16,8,0.62) 45%, rgba(28,16,8,0.10) 78%, rgba(28,16,8,0) 100%),
+    url("../images/hero-pantanal.jpg") center / cover no-repeat,
+    var(--forest-deep);
+}
+.hero-photo .hero-contours{ display:none; }
+@media (max-width: 820px){
+  .hero-photo{
+    background:
+      linear-gradient(180deg, rgba(28,16,8,0.72), rgba(28,16,8,0.72)),
+      url("../images/hero-pantanal.jpg") 20% center / cover no-repeat,
+      var(--forest-deep);
+  }
+}
