@@ -615,3 +615,35 @@ footer.site-footer .foot-bottom{
       var(--forest-deep);
   }
 }
+
+/* Áreas de atuação (página inicial): cards compactos com ícones */
+.areas-grid{
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.area-card{
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px 18px;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap: 6px;
+}
+.area-icon{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: rgba(124,59,26,0.08);
+  color: var(--forest-deep);
+  margin-bottom: 6px;
+}
+.area-icon .icon{ width: 24px; height: 24px; }
+.area-card .card-index{ margin-bottom: 0; }
+.area-card h3{ font-size: 1.05rem; line-height: 1.3; margin: 0; }
+@media (max-width: 900px){ .areas-grid{ grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px){ .areas-grid{ gap: 10px; } .area-card{ padding: 14px 12px; } .area-card h3{ font-size: 0.95rem; } }
